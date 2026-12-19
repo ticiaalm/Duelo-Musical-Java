@@ -1,4 +1,4 @@
-/* CREATE TABLE musica (id SERIAL PRIMARY KEY, titulo VARCHAR(100) NOT NULL);
+CREATE TABLE musica (id SERIAL PRIMARY KEY, titulo VARCHAR(100) NOT NULL);
 
 INSERT INTO musica (titulo) VALUES 
 ('Center Mass'),
@@ -12,4 +12,4 @@ INSERT INTO musica (titulo) VALUES
 ('The Boss'),
 ('Layla');
 
-SELECT * FROM musica; */
+SELECT * FROM musica;
